@@ -1,0 +1,98 @@
+{
+    "Logistic Regression": {
+        "accuracy": 0.995072374499538,
+        "precision": 0.9949635201954811,
+        "recall": 0.995055915400071,
+        "f1_score": 0.9950095435669767,
+        "roc_auc": 0.9994849476011145,
+        "categories": [
+            "Legitimate",
+            "Phishing"
+        ],
+        "confusion_matrix": [
+            [
+                4300,
+                22
+            ],
+            [
+                26,
+                5393
+            ]
+        ],
+        "classification_report": {
+            "Legitimate": {
+                "precision": 0.9939898289412853,
+                "recall": 0.994909763998149,
+                "f1-score": 0.9944495837187789,
+                "support": 4322.0
+            },
+            "Phishing": {
+                "precision": 0.9959372114496768,
+                "recall": 0.995202066801993,
+                "f1-score": 0.9955695034151745,
+                "support": 5419.0
+            },
+            "accuracy": 0.995072374499538,
+            "macro avg": {
+                "precision": 0.9949635201954811,
+                "recall": 0.995055915400071,
+                "f1-score": 0.9950095435669767,
+                "support": 9741.0
+            },
+            "weighted avg": {
+                "precision": 0.9950731741638471,
+                "recall": 0.995072374499538,
+                "f1-score": 0.9950726044389069,
+                "support": 9741.0
+            }
+        }
+    },
+    "Random Forest": {
+        "accuracy": 0.995175033364131,
+        "precision": 0.9949457160913948,
+        "recall": 0.9952886987606548,
+        "f1_score": 0.9951147588888885,
+        "roc_auc": 0.9996680744964821,
+        "categories": [
+            "Legitimate",
+            "Phishing"
+        ],
+        "confusion_matrix": [
+            [
+                4306,
+                16
+            ],
+            [
+                31,
+                5388
+            ]
+        ],
+        "classification_report": {
+            "Legitimate": {
+                "precision": 0.9928522019829376,
+                "recall": 0.996298010180472,
+                "f1-score": 0.9945721214920892,
+                "support": 4322.0
+            },
+            "Phishing": {
+                "precision": 0.997039230199852,
+                "recall": 0.9942793873408378,
+                "f1-score": 0.9956573962856878,
+                "support": 5419.0
+            },
+            "accuracy": 0.995175033364131,
+            "macro avg": {
+                "precision": 0.9949457160913948,
+                "recall": 0.9952886987606548,
+                "f1-score": 0.9951147588888885,
+                "support": 9741.0
+            },
+            "weighted avg": {
+                "precision": 0.9951814808975726,
+                "recall": 0.995175033364131,
+                "f1-score": 0.9951758689622167,
+                "support": 9741.0
+            }
+        }
+    }
+}

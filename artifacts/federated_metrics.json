@@ -1,0 +1,56 @@
+{
+    "model": "Federated Learning Simulation",
+    "accuracy": 0.9202340622112719,
+    "precision": 0.919109486191813,
+    "recall": 0.9193616578137545,
+    "f1_score": 0.9192338763355077,
+    "roc_auc": 0.9756191879413096,
+    "categories": [
+        "Legitimate",
+        "Phishing"
+    ],
+    "confusion_matrix": [
+        [
+            3940,
+            382
+        ],
+        [
+            395,
+            5024
+        ]
+    ],
+    "classification_report": {
+        "Legitimate": {
+            "precision": 0.908881199538639,
+            "recall": 0.9116149930587691,
+            "f1-score": 0.9102460436640869,
+            "support": 4322.0
+        },
+        "Phishing": {
+            "precision": 0.9293377728449871,
+            "recall": 0.9271083225687397,
+            "f1-score": 0.9282217090069284,
+            "support": 5419.0
+        },
+        "accuracy": 0.9202340622112719,
+        "macro avg": {
+            "precision": 0.919109486191813,
+            "recall": 0.9193616578137545,
+            "f1-score": 0.9192338763355077,
+            "support": 9741.0
+        },
+        "weighted avg": {
+            "precision": 0.9202613628429301,
+            "recall": 0.9202340622112719,
+            "f1-score": 0.9202460570603356,
+            "support": 9741.0
+        }
+    },
+    "training_samples": 29222,
+    "test_samples": 9741,
+    "number_of_clients": 3,
+    "local_epochs": 3,
+    "privacy_method": "Simulated Federated Averaging",
+    "differential_privacy": false,
+    "secure_aggregation": false
+}

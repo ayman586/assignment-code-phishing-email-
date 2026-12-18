@@ -1,0 +1,51 @@
+{
+    "accuracy": 0.9953803510933169,
+    "precision": 0.9951319319647985,
+    "recall": 0.9955200731243754,
+    "f1_score": 0.9953228572890971,
+    "roc_auc": 0.9997019971633904,
+    "categories": [
+        "Legitimate",
+        "Phishing"
+    ],
+    "confusion_matrix": [
+        [
+            4308,
+            14
+        ],
+        [
+            31,
+            5388
+        ]
+    ],
+    "classification_report": {
+        "Legitimate": {
+            "precision": 0.9928554966582162,
+            "recall": 0.996760758907913,
+            "f1-score": 0.9948042951160374,
+            "support": 4322.0
+        },
+        "Phishing": {
+            "precision": 0.9974083672713809,
+            "recall": 0.9942793873408378,
+            "f1-score": 0.9958414194621569,
+            "support": 5419.0
+        },
+        "accuracy": 0.9953803510933169,
+        "macro avg": {
+            "precision": 0.9951319319647985,
+            "recall": 0.9955200731243754,
+            "f1-score": 0.9953228572890971,
+            "support": 9741.0
+        },
+        "weighted avg": {
+            "precision": 0.9953882967662891,
+            "recall": 0.9953803510933169,
+            "f1-score": 0.9953812560883832,
+            "support": 9741.0
+        }
+    },
+    "test_samples": 9741,
+    "training_samples": 29222,
+    "model": "CNN"
+}

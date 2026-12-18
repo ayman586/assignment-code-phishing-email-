@@ -1,0 +1,51 @@
+{
+    "accuracy": 0.9929165383430859,
+    "precision": 0.9926172284931787,
+    "recall": 0.993048030824411,
+    "f1_score": 0.9928287114268992,
+    "roc_auc": 0.9984843463437256,
+    "categories": [
+        "Legitimate",
+        "Phishing"
+    ],
+    "confusion_matrix": [
+        [
+            4297,
+            25
+        ],
+        [
+            44,
+            5375
+        ]
+    ],
+    "classification_report": {
+        "Legitimate": {
+            "precision": 0.9898640866159871,
+            "recall": 0.9942156409069876,
+            "f1-score": 0.9920350917695948,
+            "support": 4322.0
+        },
+        "Phishing": {
+            "precision": 0.9953703703703703,
+            "recall": 0.9918804207418342,
+            "f1-score": 0.9936223310842037,
+            "support": 5419.0
+        },
+        "accuracy": 0.9929165383430859,
+        "macro avg": {
+            "precision": 0.9926172284931787,
+            "recall": 0.993048030824411,
+            "f1-score": 0.9928287114268992,
+            "support": 9741.0
+        },
+        "weighted avg": {
+            "precision": 0.9929272784510145,
+            "recall": 0.9929165383430859,
+            "f1-score": 0.9929180863128518,
+            "support": 9741.0
+        }
+    },
+    "test_samples": 9741,
+    "training_samples": 29222,
+    "model": "LSTM"
+}
